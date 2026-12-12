@@ -1,0 +1,4 @@
+<!doctype html><html lang="sq"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><%= title || "ALH-GP | Game Hosting" %></title><link rel="stylesheet" href="/style.css"></head><body>
+<header class="top"><a class="brand" href="/"><span class="brand-mark">A</span><span>ALH<span class="accent">-GP</span><small>GAME HOSTING</small></span></a><nav><a href="/#games">Lojërat</a><a href="/#pricing">Paketat</a><% if(user){ %><a href="<%= user.role==='admin'?'/admin':'/dashboard' %>">Paneli</a><form class="inline" method="post" action="/logout"><button class="navbtn">Dil</button></form><% }else{ %><a href="/login">Login</a><a class="nav-cta" href="/register">Krijo llogari</a><% } %></nav></header>
+<% if(notice){ %><div class="notice"><%= notice %></div><% } %>
+<main>
